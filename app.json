@@ -7,13 +7,13 @@
     "icon": "./assets/images/icon.png",
     "scheme": "imposter",
     "userInterfaceStyle": "automatic",
+    "platforms": ["android", "ios", "web"],
+
     "ios": {
       "icon": "./assets/expo.icon",
       "infoPlist": {
         "NSLocalNetworkUsageDescription": "Imposter uses your local network to find nearby game rooms and connect players.",
-        "NSBonjourServices": [
-          "_imposter-room._tcp"
-        ]
+        "NSBonjourServices": ["_imposter-room._tcp"]
       }
     },
     "android": {
@@ -25,13 +25,11 @@
       },
       "predictiveBackGestureEnabled": false,
       "package": "com.anonymous.imposter",
-      "permissions": [
-        "android.permission.ACCESS_LOCAL_NETWORK"
-      ]
+      "permissions": ["android.permission.ACCESS_LOCAL_NETWORK"]
     },
     "web": {
       "bundler": "metro",
-      "output": "server",
+      "output": "single",
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
